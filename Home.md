@@ -1,6 +1,6 @@
 # Intrsutions to run the project
 1. Download the data files from http://goo.gl/vabH3Z.
-2. Unzip the zip file and copy it somewhere. Note that it takes around 40GB once unzipped, so make sure you have enough space.
+2. Unzip the zip file and copy it somewhere. Note that it takes around 70GB once unzipped, so make sure you have enough space.
 3. The argument `--project_dir` should be set to the absolute path where the folder is.
 4. Make sure you also set --save_path to an appropriate directory where you intend the model and results are saved.
 5. Run `python train.py` to train the model. Please refer to the config.py file for the arguments and their descriptions.
