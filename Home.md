@@ -5,6 +5,8 @@
 4. Make sure you also set --save_path to an appropriate directory where you intend the model and results are saved.
 5. Run `python train.py` to train the model. Please refer to the config.py file for the arguments and their descriptions.
 6. To test, run `python test.py`
+
+There is a pre-trained model in the E2ECAD-Data.7z named E2ECAD.model which can use as well. 
  
 
 
